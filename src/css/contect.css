@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #5F8F45;
+    --secondary: #F8F9F4;
+    --accent: #D8C56B;
+    --white: #ffffff;
+    --text: #333333;
+    --border: #dddddd;
+    font-family: 'Kanit', sans-serif;
+}
+
+body {
+    font-family: 'Kanit', sans-serif;
+    background: var(--secondary);
+}
+
+header {
+    background: #5F8F45;
+    color: white;
+    padding: 20px;
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    font-family: 'Kanit', sans-serif;
+}
+
+.logo p {
+    margin-top: 5px;
+    font-family: 'Kanit', sans-serif;
+}
+
+.mobile-nav {
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.mobile-nav summary {
+    padding: 15px 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.mobile-nav summary::-webkit-details-marker {
+    display: none;
+}
+
+.mobile-nav ul {
+    list-style: none;
+}
+
+.mobile-nav li {
+    border-top: 1px solid #eee;
+}
+
+.mobile-nav a {
+    display: block;
+    text-decoration: none;
+    color: #333;
+    padding: 15px 20px;
+    font-family: 'Kanit', sans-serif;
+}
+
+.mobile-nav a:hover {
+    background: #eef6ea;
+}
+
+.contact {
+    padding: 25px;
+}
+
+.contact h2 {
+    font-family: 'Kanit', sans-serif;
+    color: #5F8F45;
+    margin-bottom: 25px;
+}
+
+form {
+    font-family: 'Kanit', sans-serif;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    font-family: 'Kanit', sans-serif;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+button {
+    font-family: 'Kanit', sans-serif;
+    width: 100%;
+    padding: 14px;
+    background: #5F8F45;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: .3s;
+}
+
+button:hover {
+    background: #4b7338;
+}
+
+footer {
+    font-family: 'Kanit', sans-serif;
+    margin-top: 40px;
+    background: #5F8F45;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (min-width:768px) {
+    form {
+        max-width: 700px;
+        margin: auto;
+    }
+}
