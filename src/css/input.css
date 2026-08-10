@@ -13,9 +13,7 @@ body {
 }
 
 
-/* =========================
-    COLOR
-========================= */
+/*color*/
 
 :root {
     --primary: #5F8F45;
@@ -142,7 +140,8 @@ header {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 25px;
+    margin-left: 50px;
+    margin-right: 50px;
     border-radius: 12px;
     text-decoration: none;
     color: var(--text);
@@ -156,6 +155,7 @@ header {
 }
 
 .phone {
+    padding: 25px;
     font-size: 2.7rem;
     margin-bottom: 15px;
     width: 100px;
@@ -163,6 +163,7 @@ header {
 }
 
 .Profile {
+    padding: 25px;
     font-size: 2.7rem;
     margin-bottom: 15px;
     width: 100px;
@@ -187,7 +188,7 @@ header {
         flex: 1;
     }
     .search-box button {
-        width: 140px;
+        width: 100px;
     }
 }
 

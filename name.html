@@ -31,12 +31,19 @@
 
     <main>
         <div class="search-box">
-            <input type="text" placeholder="ค้นหาชื่อนักศึกษา หรือรหัสนักศึกษา">
+            <input type="text" placeholder="รหัสนักศึกษา" maxlenght="10" class="student_id">
+            <input type=" text " placeholder="ค้นหาชื่อนักศึกษา " maxlenght="50" class="name_student">
+            <select name="Major " id="major_id ">
+                <option value=" ">--กรุณาเลือก--</option>
+                <option value=" ">วิทยการคอมพิวเตอร์</option>
+                <option value=" ">คณิตศาสตร์</option>
+                <option value=" ">เคมี</option>
+            </select>
             <button>ค้นหา</button>
         </div>
-        <section class="student-section">
+        <section class="student-section ">
             <h2>รายชื่อนักศึกษา</h2>
-            <div class="table-container">
+            <div class="table-container ">
                 <table>
                     <thead>
                         <tr>

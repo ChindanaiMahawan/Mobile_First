@@ -161,6 +161,21 @@ tbody tr:hover {
     background: #4c7738;
 }
 
+@media (min-width: 768px) {
+    .search-box {
+        flex-direction: row;
+        align-items: center;
+    }
+    .search-box input,
+    .search-box select {
+        flex: 1;
+    }
+    .search-box button {
+        width: 140px;
+        flex-shrink: 0;
+    }
+}
+
 footer {
     margin-top: 40px;
     padding: 20px;
